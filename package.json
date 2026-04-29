@@ -1,0 +1,51 @@
+{
+  "name": "tradestein-lite",
+  "version": "1.0.0",
+  "description": "Portfolio edition of a trading journal and analytics dashboard built with React, Vite, Supabase, and Recharts.",
+  "private": false,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "clean": "rimraf dist node_modules && npm install"
+  },
+  "keywords": [
+    "react",
+    "vite",
+    "trading-journal",
+    "dashboard",
+    "analytics",
+    "supabase",
+    "recharts",
+    "portfolio"
+  ],
+  "author": "Rodrick",
+  "license": "MIT",
+  "dependencies": {
+    "@headlessui/react": "^2.1.8",
+    "@heroicons/react": "^2.1.5",
+    "@supabase/supabase-js": "^2.45.4",
+    "canvas-confetti": "^1.9.4",
+    "dayjs": "^1.11.19",
+    "file-saver": "^2.0.5",
+    "framer-motion": "^10.18.0",
+    "html2canvas": "^1.4.1",
+    "jspdf": "^2.5.1",
+    "lucide-react": "^0.452.0",
+    "papaparse": "^5.5.3",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.26.1",
+    "recharts": "^2.15.4"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.47",
+    "rimraf": "^5.0.5",
+    "tailwindcss": "^3.4.13",
+    "vite": "^5.4.2",
+    "vite-plugin-pwa": "^1.1.0"
+  }
+}
